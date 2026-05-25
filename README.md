@@ -4,9 +4,9 @@ A secure, 3-tier self-hosted Agentic AI Orchestration template automating 21 cor
 
 ---
 
-## 📺 1-Minute Live Production Demo
+## 📺 1-Minute Live Production Demo + ROI sheet.
 ⚠️ ## 📺 1-Minute Live Production Demo
-*Contact me directly via the LinkedIn link at the bottom of this page, and I will instantly send over our 1-minute video trace showcasing the 21 use-case compliance tests passing live in Termux alongside our n8n canvas deployment.*
+*Contact me directly via the LinkedIn link at the bottom of this page, and I will instantly send over our 1-minute video trace showcasing the 21 use-case compliance tests passing live in Termux alongside our n8n canvas deployment with ROI sheet.*
 
 ---
 
